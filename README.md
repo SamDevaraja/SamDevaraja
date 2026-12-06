@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="Sam Devaraja J - Pre-final year CSE student" width="100%"/>
+  <img src="github banner.svg" alt="Sam Devaraja J - Pre-final year CSE student" width="100%"/>
 </p>
 
 <h3 align="center">Building intelligent systems and full-stack applications, one project at a time.</h3>
