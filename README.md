@@ -62,8 +62,6 @@ A full-stack web application for managing retail operations efficiently, with **
 
 <p align="center">
   <a href="https://github.com/SamDevaraja?tab=followers"><img src="https://img.shields.io/github/followers/SamDevaraja?style=for-the-badge&logo=github&label=Followers&color=181717" alt="Followers"/></a>
-  <a href="https://github.com/SamDevaraja/StockVision-Stock-Market-Analysis-System"><img src="https://img.shields.io/github/stars/SamDevaraja/StockVision-Stock-Market-Analysis-System?style=for-the-badge&logo=github&label=StockVision%20Stars&color=yellow" alt="StockVision stars"/></a>
-  <a href="https://github.com/SamDevaraja/StockVision-Stock-Market-Analysis-System/commits"><img src="https://img.shields.io/github/last-commit/SamDevaraja/StockVision-Stock-Market-Analysis-System?style=for-the-badge&logo=git&label=Last%20Commit&color=2ea44f" alt="Last commit"/></a>
 </p>
 
 ---
